@@ -37,5 +37,6 @@ I documented how three tools support incident investigations.
 
 ## Certificates
 
+- **Python (Basic)** · HackerRank · 21 December 2026 · Credential ID `E550FD92C234`
 - **Introduction to Cybersecurity** · Cisco Networking Academy · December 2026
 - **Human Computer Interaction** · NPTEL · Gold, 90% · April 2026
